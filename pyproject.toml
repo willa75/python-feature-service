@@ -1,0 +1,18 @@
+[project]
+name = "python-feature-service"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aws-lambda-powertools>=3.22.1",
+    "pydantic>=2.12.4",
+    "python-ulid>=3.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "boto3>=1.40.69",
+    "faker>=37.12.0",
+    "pytest>=9.0.0",
+]
